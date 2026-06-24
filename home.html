@@ -1,22 +1,44 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta author="BACAR-SAID Farel" content="Web development studies">
-        <title>Home</title>
-        <link rel="stylesheet" href="main.css">
-    </head>
-    <body class="menu_page">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta author="BACAR-SAID Farel" content="Web development studies">
+    <title>Home</title>
+    <link rel="stylesheet" href="main.css">
+    <script src="keyboard.js"></script>
+</head>
+
+<body class="menu_body">
+    <header>
         <h1 class="page_title">**MYSTERY NUMBER**</h1>
-
         <h2 id="score">No saved score yet</h2>
+    </header>
+    <main>
+        <a href="game.html">
+            <button class="menu_button">
+                New Game(^Z)
+            </button>
+        </a>
+        <a href="settings.html">
+            <button class="menu_button">
+                Settings(^,)
+            </button>
+        </a>
+        <a href="best_scores.html">
+            <button class="menu_button">
+                Best scores(^G)
+            </button>
+        </a>
+        <!-- I will try to resolve that later
+                <a href="#">
+                    <button class="menu_button">
+                        Quit
+                    </button>
+                </a>
+                -->
+    </main>
+</body>
 
-        <div class="menu_section">
-            <button class="menu_button">New Game</button>
-            <button class="menu_button">Settings</button>
-            <button class="menu_button">Best scores</button>
-            <button class="menu_button">Quit</button>
-        </div>
-    </body>
 </html>
