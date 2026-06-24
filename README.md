@@ -1,10 +1,7 @@
-# Web-Development-Learning
-With all the projects inside, I will learn and master web technologies (JavaScript, React, Next.JS, Tailwind CSS, and possibly backend).
+# Mystery Number
+With the mystery number project, I will try to go as further as possible onto web development technologies (JavaScript, React, Next.JS, Tailwind CSS, and possibly backend).
 
 List of projects :
-
-- Mystery Number (a C++ GUI project I had to do on classes, Imma refund it in JavaScript since I have no prior knowledge of that language)
-- Not another yet
 
 Technologies / skills mastered :
 - HTML and basic CSS
